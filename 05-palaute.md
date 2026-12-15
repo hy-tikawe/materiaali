@@ -10,6 +10,77 @@ Tällä sivulla julkaistaan yhteenvedot kurssin toteutuksilla kerätystä palaut
 
 ***
 
+## Syksy 2026 periodi 2
+
+Kurssipalautteen antoi 33 opiskelijaa.
+
+Palautteen perusteella kurssi on melko toimiva nykyisellään, mutta palautteessa on useita hyviä ehdotuksia kurssin kehittämiseksi.
+
+Kurssimateriaaliin toivotaan esimerkiksi lisää ohjeita tekoälyn käyttämiseen, versionhallintaan, ja ulkoasun tekemiseen liittyen. Nämä ovat hyviä ehdotuksia, ja kurssimateriaalia kehitetään pikkuhiljaa.
+
+Joissakin palautteissa tulee esille toive siitä, että kurssilla saisi valita vapaammin sovelluksen toteutustekniikat. Toistaiseksi kurssilla on ajatuksena, että kaikki toteuttavat sovelluksen melko samalla tavalla, mikä selkeyttää kurssin järjestämistä ja erityisesti vertaisarviointia.
+
+### Numeerinen palaute
+
+Arvioi seuraavia väitteitä (1 = täysin eri mieltä, 5 = täysin samaa mieltä):
+
+* Kurssin rakenne ja aikataulu olivat selkeät: 4.85
+* Kurssilla oli selvästi esitetty, mitä tulisi oppia: 4.73
+* Kurssi kannusti keskustelemaan ajatuksista ja näkökulmista: 3.89
+* Oppimisen arvioinnin vaatimukset olivat selvät: 4.61
+* Kurssi auttoi luomaan yhteyksiä aikaisempiin tietoihin: 4.58
+
+Kurssin raskaus (1 = turhan kevyt, 5 = turhan raskas):
+
+* Työmäärä suhteessa opintopisteisiin oli: 2.94
+
+Kurssin kokonaisarvosana:
+
+* Kokonaisarvosana kurssille: 4.55
+
+### Miten kehittäisit kurssia?
+
+* Ainoa asia mikä oli vähän epäselvää oli mitä käytännössä tarkoittaa että sovellus on 'saman tyylinen kuin kurssimateriaalissa'.
+* Deadline -tavoitteet tuntuivat joillakin kerroilla hiukan epäselviltä.
+* Deadlinet seuraaville välipalautuksille voisi olla pitempiä
+* Ehkä jotain suuntaa antavia ohjeita vibe koodaamiseen ja miten tekoälyä voi käyttää hyödykseen. Vertaisarvioinnissa koin vähän vaikeuksia ymmärtää miten se pisteytetään, vaikka luulin tutkivani oikeita asioita.
+* En keksi selkeää kehittämiskohdetta. Aina välillä oli vähän epäselvää, että mitä jollain asialla tarkoitettiin välipalautteissa, mutta lopulta vaatimukset olivat niin selkeät, ettei se oikeastaan haitannut. Eikä tarkastajilla aikaa kirjoittaa esseitä joka kohtaan.
+* Enemmän valinnanvapautta toteutusteknologioihin.
+* eos
+* Jag kommer inte på med något.
+* Jos sovellus ei saa toista vertaisarviointia, voisi mahdollisesti assari tms. antaa sen, jolloin kaikki kurssilaiset saavat saman verran palautetta sovelluksesta.
+* Kertoisin ja opettaisin Git:n käyttöä enemmän.
+* Kurssilla olisi voinut olla jonkinlainen tapaaminen, jossa opiskelijat esittelisivät sovelluksiaan keskenään.
+* Kurssimateriaalissa navigointi oli mielestäni hieman vaikeaa. Materiaali oli hyvin ymmärrettävää, mutta tiettyjen asioiden löytäminen oli hieman haastavaa.
+* Kurssimateriaalit voisivat olla laajemmat ja yksityiskohtaisemmat.
+* Kurssin aikana tuli sellainen olo, että olisi kaivannut jonkinlaisia luentotyylisiä läpikäyntejä kurssimateriaalissa käydyille asioille. Muutaman luennon verran, joissa olisi voinut kerrata tärkeimmät jutut, joita oli esitelty materiaalissa.
+* Kurssin kirjalliset materiaalit ovat mielestäni selkeitä ja hyvin tehtyjä. Niiden lisäksi toivoisin enemmän opettajan tekemiä opetusvideoita. Videoissa opettaja voisi selittää kurssin aiheita ja näyttää koodiesimerkkejä vaihe vaiheelta..
+* Kurssin ohjeistus oli selkeä ja sisällöltään toimiva. En keksi nyt mitän konkreettista parannettavaa.
+* Kurssin toimintatavat voisivat olla vapaammat
+* Kurssin uusimisesta voisi olla paremmin tietoa saatavilla esim "Ohjeet ja aikataulu" osiossa. Voisi kannustaa opiskelijoita kerralla purkkiin tai vähintään opiskelija olisi paremmin perillä, jos joutuu uusimaan.
+* lisää hienon frontendin tekemisestä
+* Mielestäni kurssi on toteutettu erinomaisella tavalla ja palvelee tarkoitustaan.
+* mielestäni, ei ole mitään parannettava
+* Need more time for development
+* Ohjeiden mukaan toteutetut sovellukset ovat keskenään aika samanlaisia. Olisikohan jokin keino saada enemmän monimuotoisuutta kurssitöihin? Tämä voisi tehdä vertaisarvioista haastavampia ja kiinnostavampia.
+* Olisi siistiä tietää näistä asioista myös oikean maailman asioita kuten isojen tietokentojen kustannuksista ja isoista määristä käyttäjiä käytännössä.
+* Päivitetyt kurssimateriaalit
+* Seems good as is.
+* Sen, että jos unohtaa tehdä vertais arvioinin niin ei automaattisesti lennä pois kursilta vaan esimerkiksi saisi automaattisen arvosana alennuksen
+* Todella pieni ehdotus, mutta Discord ei ole mieluinen keskustelualusta isohkolle osalle opiskelijoista, kurssikeskustelua varten voisi Moodle -sivukin olla ihan kiva.
+* toteutettavan ohjelmiston vaatimukset ovat hieman liian rajaavia. Osa toiminnoista voisi toteuttaa mukavemmin ja luovemmin, mutta vaatimukset estävät sitä.
+* Useampi projekti, varsinkin nyt kun tekoälyä voi käyttää. Kehittäävaikkaa 3 erilaista projektia saman kurssin aikana.
+
+### Muita huomioita
+
+* Erittäin hyvä kurssi missä pääsi hyötykäyttämään ja oppimaan erilaisia LLM koneita softa devauksessa.
+* Itseopiskelumateriaalit ovat hyvät, ja kurssin ajan sai myös paljon perusteellista palautetta koodaamisestaan! Myös muiden töiden vertaisarviointi auttoi näkemään oman työn objektiivisemmin, ja oli muutenkin opettavaista.
+* Tekoälyn käyttö oli silmiä avaavaa, ja tuntui helpottavalta kiireisenä periodina.
+* Materiaali oli mielestäni selkeä ja sen pohjalta oli mielekästä alkaa rakentaa omaa projektia.
+* Tihennetty tarkastusväli on todella hyvä muutos!
+
+***
+
 ## Syksy 2026 periodi 1
 
 Kurssipalautteen antoi 22 opiskelijaa.
